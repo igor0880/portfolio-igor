@@ -1,0 +1,23 @@
+PORTFÓLIO PROFISSIONAL — IGOR EMANUEL CAMILO TAVARES
+
+COMO VISUALIZAR
+1. Extraia todos os arquivos desta pasta.
+2. Abra o arquivo index.html no navegador.
+
+COMO ALTERAR AS INFORMAÇÕES
+1. Abra o arquivo dados.js em um editor de texto (por exemplo, Bloco de Notas ou VS Code).
+2. Altere os textos entre aspas.
+3. Para adicionar uma experiência, copie um bloco dentro de "experiences" e altere empresa, cargo, período e descrição.
+4. Para adicionar um curso, copie um bloco dentro de "courses".
+5. Para adicionar uma habilidade, inclua um novo texto dentro de "skills".
+6. Salve o arquivo e atualize a página no navegador.
+
+COMO GERAR UM PDF
+Clique em "Salvar currículo em PDF" no site e escolha "Salvar como PDF" na janela de impressão do navegador.
+
+PUBLICAÇÃO
+O site é estático e pode ser publicado gratuitamente em serviços como GitHub Pages ou Netlify.
+O endereço residencial completo não foi incluído por segurança. O site mostra apenas Maceió — AL.
+
+OBSERVAÇÃO
+Os dados pessoais de contato ficam visíveis publicamente quando o site é publicado. Se preferir, use um e-mail profissional dedicado.

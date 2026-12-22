@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio profissional de Igor Emanuel Camilo Tavares.">
+  <title>Igor Emanuel Camilo Tavares | Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-glow"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio"><span class="brand-mark">I</span><span>IGOR<span class="brand-dot">.</span></span></a>
+    <nav>
+      <a href="#sobre">Sobre</a><a href="#experiencia">Experiência</a><a href="#formacao">Formação</a><a href="#competencias">Competências</a>
+    </nav>
+    <a class="nav-contact" href="#contato">Contato <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> PORTFÓLIO PROFISSIONAL</div>
+        <p class="hero-kicker">Olá, eu sou</p>
+        <h1 id="hero-name"></h1>
+        <h2>Profissional administrativo e de operações <span class="blue-text">|</span> Estudante de Tecnologia</h2>
+        <p class="hero-intro" id="hero-summary"></p>
+        <div class="hero-actions">
+          <a class="button primary" href="#experiencia">Conheça minha trajetória <span>↓</span></a>
+          <button class="button secondary" onclick="window.print()">Salvar currículo em PDF <span>↗</span></button>
+        </div>
+        <div class="hero-meta"><span><i class="meta-dot"></i> Maceió, Alagoas</span><span>ADS · 5º período</span><span>CNH AB</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+        <div class="monogram-card">
+          <div class="monogram-top"><span>PERFIL PROFISSIONAL</span><span class="tiny-square">✳</span></div>
+          <div class="monogram">I<span>.</span></div>
+          <div class="monogram-bottom"><strong id="visual-name"></strong><span>ADMINISTRAÇÃO · OPERAÇÕES · TECNOLOGIA</span></div>
+        </div>
+        <div class="floating-chip chip-top"><span class="chip-icon">⌘</span><span><b>ADS</b><small>Em andamento</small></span></div>
+        <div class="floating-chip chip-bottom"><span class="chip-icon">↗</span><span><b>Experiência</b><small>Multissetorial</small></span></div>
+      </div>
+    </section>
+
+    <section class="stats section-wrap">
+      <div><strong>6</strong><span>Experiências profissionais</span></div>
+      <div><strong>2</strong><span>Cursos complementares</span></div>
+      <div><strong>ADS</strong><span>Graduação em andamento</span></div>
+      <div><strong>AB</strong><span>Carteira de habilitação</span></div>
+    </section>
+
+    <section class="content-section section-wrap" id="sobre">
+      <div class="section-heading"><span class="section-index">01 / SOBRE</span><h2>Um pouco sobre <em>mim.</em></h2></div>
+      <div class="about-grid">
+        <p class="about-lead" id="about-text"></p>
+        <div class="about-note"><span class="note-icon">✳</span><p>Em constante aprendizado, com interesse em ampliar meus conhecimentos e construir minha trajetória na área de tecnologia.</p><span class="note-caption">FOCO EM DESENVOLVIMENTO PROFISSIONAL</span></div>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="experiencia">
+      <div class="section-heading"><span class="section-index">02 / TRAJETÓRIA</span><h2>Experiência <em>profissional.</em></h2><p>Minha vivência em diferentes áreas, empresas e rotinas de trabalho.</p></div>
+      <div class="timeline" id="experience-list"></div>
+    </section>
+
+    <section class="content-section section-wrap" id="formacao">
+      <div class="section-heading"><span class="section-index">03 / APRENDIZADO</span><h2>Formação & <em>cursos.</em></h2></div>
+      <div class="education-grid">
+        <article class="education-card featured">
+          <span class="card-label">FORMAÇÃO ACADÊMICA</span><span class="edu-icon">⌘</span>
+          <h3 id="college-name"></h3><p id="college-course"></p><div class="edu-footer"><span id="college-status"></span><span>ENSINO SUPERIOR</span></div>
+        </article>
+        <article class="education-card">
+          <span class="card-label">FORMAÇÃO ESCOLAR</span><span class="edu-icon">▤</span>
+          <h3>Fundação Bradesco</h3><p>Ensino Médio completo</p><div class="edu-footer"><span>Concluído em 2016</span><span>ENSINO MÉDIO</span></div>
+        </article>
+      </div>
+      <div class="courses-title"><h3>Cursos complementares</h3><span>CONHECIMENTO EM CONSTRUÇÃO</span></div>
+      <div class="course-list" id="course-list"></div>
+    </section>
+
+    <section class="content-section section-wrap" id="competencias">
+      <div class="section-heading"><span class="section-index">04 / CONHECIMENTOS</span><h2>Competências & <em>informações.</em></h2></div>
+      <div class="skills-grid">
+        <div class="skill-panel"><span class="card-label">ÁREAS DE EXPERIÊNCIA</span><div class="skill-tags" id="skill-tags"></div></div>
+        <div class="skill-panel info-panel"><span class="card-label">INFORMAÇÕES ADICIONAIS</span><div class="info-row"><span>Idioma</span><b>Português — nativo</b></div><div class="info-row"><span>Habilitação</span><b>CNH categoria AB</b></div><div class="info-row"><span>Localização</span><b>Maceió — AL</b></div></div>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contato">
+      <div><span class="section-index">05 / CONTATO</span><h2>Vamos conversar<span class="blue-text">?</span></h2><p>Estou aberto a oportunidades profissionais e novos desafios.</p></div>
+      <div class="contact-links" id="contact-links"></div>
+    </section>
+  </main>
+  <footer class="footer section-wrap"><a class="brand" href="#inicio"><span class="brand-mark">I</span><span>IGOR<span class="brand-dot">.</span></span></a><span>© <span id="year"></span> Igor Emanuel Camilo Tavares</span><a href="#inicio">Voltar ao topo ↑</a></footer>
+  <script src="dados.js"></script><script src="script.js"></script>
+</body>
+</html>
